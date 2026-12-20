@@ -1,0 +1,10 @@
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#071826;overflow:hidden;font-family:Verdana,Geneva,sans-serif}
+#wrap{position:relative;width:100vw;height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,#173d57,#04101c 75%)}
+canvas{width:min(100vw,177.78vh);height:min(56.25vw,100vh);display:block;box-shadow:0 18px 70px #000c}
+#brief{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);width:min(620px,92vw);text-align:center;color:#fff7e6;background:linear-gradient(160deg,rgba(8,34,52,.88),rgba(48,26,12,.86));border:2px solid #ffca6a;border-radius:22px;padding:28px 36px 22px;box-shadow:0 20px 60px #000a}
+#brief h1{margin:0;font-size:44px;letter-spacing:3px;color:#ffd98a;text-shadow:0 3px 0 #7a3c10}
+#brief .sub{color:#9fe8e2;font-weight:bold;letter-spacing:1px}
+#brief p{font-size:17px;line-height:1.45}.keys{color:#ffe9bb;background:#0006;border-radius:12px;padding:10px}
+#launch{font-size:21px;font-weight:bold;letter-spacing:1px;color:#2b1604;background:linear-gradient(#ffe29a,#ff9d3c);border:0;border-radius:999px;padding:14px 34px;cursor:pointer;box-shadow:0 6px 0 #8a4a12}
+#launch:hover{filter:brightness(1.08)}#brief .tiny{font-size:12px;color:#cfe8ef}
+.hidden{display:none!important}
